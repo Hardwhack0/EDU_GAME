@@ -11,7 +11,7 @@ Detektivní vzdělávací hra o **rozpoznávání online podvodů** (phishing, f
 
 Online podvody jsou dnes jedním z nejběžnějších typů kriminality a oběťmi se stávají i chytří lidé. Podvodníci totiž neútočí na techniku, ale na **emoce a spěch**. Přitom jde o dovednost, kterou se dá naučit: stačí znát pár opakujících se vzorců (falešná doména, tlak na čas, žádost o PIN, příliš dobrá cena).
 
-Tradiční školení („přečti si seznam rad“) se rychle zapomene. Proto je hra postavená jako **detektivka**: hráč nedostane poučku, ale *důkaz* (e-mail, SMS, e-shop, chat), který musí sám vyšetřit.
+Tradiční školení se rychle zapomene. Proto je hra postavená jako **detektivka**: hráč nedostane poučku, ale *důkaz* (e-mail, SMS, e-shop, chat), který musí sám vyšetřit.
 
 ## 2. Jak hra funguje
 
