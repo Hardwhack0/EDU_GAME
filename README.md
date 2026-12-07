@@ -3,7 +3,7 @@
 Detektivní vzdělávací hra o **rozpoznávání online podvodů** (phishing, falešné SMS od banky, falešné e-shopy, podvod „Ahoj mami“).
 Čisté **HTML + CSS + JavaScript**, žádné knihovny, žádný server. Stačí otevřít `index.html`.
 
-**▶ Hrát:** `https://<uživatel>.github.io/<repozitář>/` _(odkaz doplním po nasazení na GitHub Pages)_
+**▶ Hrát:** [https://hardwhack0.github.io/EDU_GAME/](https://hardwhack0.github.io/EDU_GAME/)
 
 ---
 
